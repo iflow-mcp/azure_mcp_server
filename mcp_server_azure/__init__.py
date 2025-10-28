@@ -1,13 +1,12 @@
-from mcp_server_azure import azure_server
+from .azure_server import main as azure_main
 import asyncio
-
 
 def main():
     """Main entry point for the package."""
-    asyncio.run(azure_server.main())
-
+    asyncio.run(azure_main())
 
 # Optionally expose other important items at package level
-__all__ = ["main", "azure_server"]
-if "__name__" == "__main__":
+__all__ = ["main"]
+
+if __name__ == "__main__":
     main()

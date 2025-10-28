@@ -8,7 +8,7 @@ from functools import lru_cache
 import base64
 import io
 import asyncio
-from dotenv import load_dotenv
+# from dotenv import load_dotenv  # Removed dependency
 import mcp.server.stdio
 from mcp.server import Server, NotificationOptions
 from mcp.server.models import InitializationOptions
@@ -24,7 +24,7 @@ from mcp_server_azure.azure_utils import (
     get_cosmosdb_type,
 )  # Assuming you choose Cosmos DB
 
-load_dotenv()
+# load_dotenv()  # Removed dependency
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("azure-mcp-server")
 
